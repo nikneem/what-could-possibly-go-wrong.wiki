@@ -67,9 +67,9 @@ Each section includes:
    
 ## Alternatieve volgorde
 
-- Year n: Junior Dev: bestaand project
+- Year n: Junior Dev: bestaand project [Eduard]
   - SOLID
-- Year n: Medior Dev:
+- Year n: Medior Dev: [Sander]
   - Dependencies / inzet nieuwe technieken
     - SnakeCaseNaming example: doe iets zelfs ipv convenience library dependency (Left-pad Syndrome)
     - Licenties?
@@ -78,7 +78,7 @@ Each section includes:
     - Lessons
       - Be intentional about dependencies—use them wisely, but don’t reach for a library just because it exists!
       - Prioritize maintainability and security—dependencies are a long-term commitment.
-- Year n: Lead Dev: eigen project
+- Year n: Lead Dev: eigen project [Sander]
   - Happy Path-Driven Development
     - Teveel focus op bouw, onvoldoende aandacht voor 'bijzaken': observability, foutafhandeling, dev experience
       - Voorbeeld: livegang Mijn Fudura
@@ -93,11 +93,12 @@ Each section includes:
       - A strong foundation (observability, error handling, local DX) enables long-term success.
       - Functional code is what users see, but non-functional code is what keeps the system running.
       - A poor developer experience slows everything down—good tooling pays off!
-- Year n: Software Architect: monolith vs microservice
+- Year n: Software Architect: monolith vs microservice [Eduard]
   - Eerst high-level architectuur
   - Daarna kunnen we doorgaan richting functionele cohesie
   - Consistentie tussen services past hier ook in: eventing / message box / manual re-sync
 
+Bonus: AI gevaar en opportunities. Don't accept the defaults
 
 ## Closing Thoughts & Takeaways
 
