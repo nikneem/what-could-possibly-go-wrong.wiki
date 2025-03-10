@@ -65,6 +65,39 @@ Each section includes:
    2. Lesson learned: focus niet alleen op de happy flow
    
    
+## Alternatieve volgorde
+
+- Year n: Junior Dev: bestaand project
+  - SOLID
+- Year n: Medior Dev:
+  - Dependencies / inzet nieuwe technieken
+    - SnakeCaseNaming example: doe iets zelfs ipv convenience library dependency (Left-pad Syndrome)
+    - Licenties?
+    - Werkt twee kanten op: NIH <-----> Dependency Hell
+      - Transitive Dependency Explosion (kleine library geeft veel dependencies)
+    - Lessons
+      - Be intentional about dependencies—use them wisely, but don’t reach for a library just because it exists!
+      - Prioritize maintainability and security—dependencies are a long-term commitment.
+- Year n: Lead Dev: eigen project
+  - Happy Path-Driven Development
+    - Teveel focus op bouw, onvoldoende aandacht voor 'bijzaken': observability, foutafhandeling, dev experience
+      - Voorbeeld: livegang Mijn Fudura
+      - Link met .NET Aspire (ook vanwege retries...)
+    - This happens when teams focus only on the functional requirements—what the app is supposed to do—while ignoring: observability, resilience, local dev experience, perf
+    - Symptoms
+      - Everything works fine in dev/test, but when things go wrong in production, there’s no visibility.
+      - Lack of proper logging, tracing, and metrics—so debugging issues becomes impossible.
+      - No thought given to failure scenarios (e.g., what if an API call times out?).
+      - Poor local development experience slows teams down.
+    - Lessons
+      - A strong foundation (observability, error handling, local DX) enables long-term success.
+      - Functional code is what users see, but non-functional code is what keeps the system running.
+      - A poor developer experience slows everything down—good tooling pays off!
+- Year n: Software Architect: monolith vs microservice
+  - Eerst high-level architectuur
+  - Daarna kunnen we doorgaan richting functionele cohesie
+  - Consistentie tussen services past hier ook in: eventing / message box / manual re-sync
+
 
 ## Closing Thoughts & Takeaways
 
